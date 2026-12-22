@@ -143,8 +143,8 @@ void CNtlPLCharacterProperty::SaveSerialize( CNtlSerializer& sOut )
     sOut.In(&m_vFaceCameraLookAt, sizeof(RwV3d));	
 
 	// Walk Speed
-	sOut<<m_fInitRunFrontAnimSpeed;
 	sOut<<m_fInitWalkFrontAnimSpeed;
+	sOut<<m_fInitRunFrontAnimSpeed;
 }
 
 void CNtlPLCharacterProperty::LoadSerialize( CNtlSerializer& sIn ) 
