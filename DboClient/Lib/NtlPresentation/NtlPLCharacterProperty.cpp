@@ -110,7 +110,7 @@ void CNtlPLCharacterProperty::SaveSerialize( CNtlSerializer& sOut )
 	sOut<<m_fAlphaDistance;
 
 	// Link Effect List
-	sOut<<m_vLinkEffect.size();
+	sOut<<(RwUInt32)m_vLinkEffect.size();
 	for(UINT i = 0; i < m_vLinkEffect.size(); ++i)
 	{
 		if(m_vLinkEffect[i])
@@ -129,7 +129,7 @@ void CNtlPLCharacterProperty::SaveSerialize( CNtlSerializer& sOut )
     sOut.In(&m_bboxAnim, sizeof(RwBBox));	
 
 	// Unknown
-	sOut << m_vLinkUnknownProp.size();
+	sOut<<(RwUInt32)m_vLinkUnknownProp.size();
 	for (UINT i = 0; i < m_vLinkUnknownProp.size(); ++i)
 	{
 		if (m_vLinkUnknownProp[i])

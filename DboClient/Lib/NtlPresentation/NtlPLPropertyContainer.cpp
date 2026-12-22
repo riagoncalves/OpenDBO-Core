@@ -1928,7 +1928,7 @@ RwBool CNtlPLPropertyContainer::SaveCharacterSerialize(CNtlFileSerializer& sl)
 	sl<<CNtlPLCharacterProperty::m_strVer;
 	sl<<CNtlPLCharacterProperty::m_strCharacterDataPath;
 
-	sl<<m_mapCharacter.size();
+	sl<<(RwUInt32)m_mapCharacter.size();
 	MapProp::iterator it = m_mapCharacter.begin();
 	for(; it != m_mapCharacter.end(); ++it)
 	{
@@ -1969,7 +1969,7 @@ RwBool CNtlPLPropertyContainer::SaveObjectSerialzie( CNtlFileSerializer& sl )
 	sl<<CNtlPLObjectProperty::m_strVer;
 	sl<<CNtlPLObjectProperty::m_strMeshPath;
 
-	sl<<m_mapObject.size();
+	sl<<(RwUInt32)m_mapObject.size();
 
 	MapProp::iterator it = m_mapObject.begin();
 	for(; it != m_mapObject.end(); ++it)
@@ -2010,7 +2010,7 @@ RwBool CNtlPLPropertyContainer::SaveItemSerialize( CNtlFileSerializer& sl )
 	sl<<CNtlPLItemProperty::m_strVer;
 	sl<<CNtlPLItemProperty::m_strItemDataPath;
 
-	sl<<m_mapItem.size();
+	sl<<(RwUInt32)m_mapItem.size();
 	MapProp::iterator it = m_mapItem.begin();
 	for(; it != m_mapItem.end(); ++it)
 	{

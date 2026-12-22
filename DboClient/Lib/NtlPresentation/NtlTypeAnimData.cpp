@@ -131,7 +131,7 @@ void CNtlTypeAnimTable::Remove(RwUInt32 uiKey)
 void CNtlTypeAnimTable::SaveSerialize(  CNtlSerializer& sOut ) 
 {
 	sOut<<m_strAnimPath;
-	sOut<<m_mapTypeAnim.size();				// Size
+	sOut<<(RwUInt32)m_mapTypeAnim.size();				// Size
 	TYPE_ANIM_MAP_ITER it = m_mapTypeAnim.begin();
 	for(; it != m_mapTypeAnim.end(); ++it)
 	{
@@ -144,7 +144,7 @@ void CNtlTypeAnimTable::SaveSerialize(  CNtlSerializer& sOut )
 		sOut<<pTypeAnimData->fPlayTime;				// Play Time
         sOut<<pTypeAnimData->flagAnim;              // Anim Flag
 
-		sOut<<pTypeAnimData->vecAnimEvent.size();	// Event Size		
+		sOut<<(RwUInt32)pTypeAnimData->vecAnimEvent.size();	// Event Size		
 		for each(SEventAnim* pEventAnim in pTypeAnimData->vecAnimEvent)
 		{
 			if(pEventAnim)

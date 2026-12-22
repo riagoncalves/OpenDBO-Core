@@ -95,7 +95,7 @@ void CNtlPLObjectProperty::SaveSerialize( CNtlSerializer& sOut )
 	sOut<<m_strCollisionMeshName;
 
 	// Link Effect List
-	sOut<<m_vLinkEffect.size();
+	sOut<<(RwUInt32)m_vLinkEffect.size();
 	for(UINT i = 0; i < m_vLinkEffect.size(); ++i)
 	{
 		if(m_vLinkEffect[i])
