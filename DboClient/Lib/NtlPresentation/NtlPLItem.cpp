@@ -602,6 +602,9 @@ void CNtlPLItem::SetRemoveEquip()
 					RpAtomicSetFrame(pAtomic, m_vecAtomicList[i]->pFrame);
 					RpSkinAtomicSetHAnimHierarchy(pAtomic, NULL);
 				}
+
+				// the owner lists these atomics since the item was put on: without this it writes to them after the item frees them
+				m_pOwner->UpdateCharacterAtomicList();
 			}
 
 			if(bOwnerAddWorld)
